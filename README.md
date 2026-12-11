@@ -193,3 +193,12 @@ If you find our work useful for your research, please consider citing:
 ## Acknowledgements
 
 This project builds upon [NSFF](https://github.com/zhengqili/Neural-Scene-Flow-Fields), [Depth-Anything-V2](https://github.com/DepthAnything/Depth-Anything-V2), [DINO-tracker](https://github.com/AssafSinger94/dino-tracker), [SAM2](https://github.com/facebookresearch/sam2), and [Difix3D](https://github.com/nv-tlabs/Difix3D). We thank the authors for their excellent work.
+
+## License
+
+This code is released under the [MIT License](LICENSE). It is built upon
+[Neural Scene Flow Fields](https://github.com/zhengqili/Neural-Scene-Flow-Fields)
+(MIT License). Third-party submodules are subject to their own licenses.
+
+The HDR-GoPro dataset is released separately under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
+(see the [HuggingFace page](link)).
