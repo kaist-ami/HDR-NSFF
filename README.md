@@ -201,4 +201,4 @@ This code is released under the [MIT License](LICENSE). It is built upon
 (MIT License). Third-party submodules are subject to their own licenses.
 
 The HDR-GoPro dataset is released separately under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
-(see the [HuggingFace page](link)).
+(see the [HuggingFace page]((https://huggingface.co/datasets/SHlNDY/HDR-NSFF)).
